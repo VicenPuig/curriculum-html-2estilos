@@ -1,0 +1,252 @@
+/* ==========================================
+   MODERNO.CSS - ESTILO PSEUDO AERO / FRUTIGER
+   ========================================== */
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Audiowide&display=swap');
+
+/* Fuente retro local (usada tambien en retro.css) */
+@font-face {
+  font-family: "MiFuenteRetro";
+  src: url("../fonts/PixelifySans-VariableFont_wght.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* RESET BASICO */
+* {
+  margin: 3px;
+  padding: 3px;
+  box-sizing: border-box;
+  font-family: "Audiowide", sans-serif;
+}
+
+/* HTML */
+html {
+  background: linear-gradient(180deg, #b6d8ee 0%, #eaf4fa 100%);
+}
+
+/* ================= HEADER ================= */
+
+header {
+  background: linear-gradient(90deg, #6fb8f1, #98cde9);
+  color: #0b2239;
+  padding: 15px;
+  text-align: center;
+  border-bottom: 3px solid #2b6cb0;
+}
+
+header h1 {
+  font-size: 2.2em;
+}
+
+header h2 {
+  font-size: 1.1em;
+  font-weight: 300;
+}
+
+header .botonesCSS {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+header .botonesCSS button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 2px solid #7cd4f7;
+  background-color: #ffffffd9;
+  cursor: pointer;
+}
+
+header .botonesCSS button:last-child {
+  font-family: "MiFuenteRetro";
+}
+
+.botonesCSS button:hover {
+  background-color: #d9f2ff;
+}
+
+/* ================= NAV ================= */
+
+nav {
+  background: linear-gradient(90deg, #91e0e5, #b2f0f4);
+  border-radius: 16px;
+  text-align: center;
+  margin: 15px auto;
+  padding: 8px;
+  max-width: 900px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+nav a {
+  text-decoration: none;
+  color: #00334e;
+  margin: 0 8px;
+  font-weight: bold;
+}
+
+nav a::before {
+  content: "* ";
+  color: #00a8b8;
+}
+
+nav a::after {
+  content: " *";
+  color: #00a8b8;
+}
+
+nav a:hover {
+  color: #e2ea48;
+}
+
+/* ================= MAIN ================= */
+
+main {
+  background-color: #e9fff3;
+  border-radius: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.1);
+}
+
+main section {
+  padding: 12px;
+  border-bottom: 2px solid #cfd8dc;
+}
+
+main section h2 {
+  color: #185a9d;
+  font-size: 1.5em;
+  margin-bottom: 10px;
+}
+
+/* ================= FORMACION + TECNOLOGIAS ================= */
+
+#formacion,
+#tecnologias {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* ================= ICON LIST ================= */
+
+.icon-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.icon-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #ffffffd9;
+  padding: 14px 16px;
+  border-radius: 14px;
+  min-width: 240px;
+  flex: 1 1 240px;
+  box-shadow:
+    inset 0 0 6px rgba(255,255,255,0.4),
+    0 2px 6px rgba(0,0,0,0.08);
+}
+
+.icon-item img {
+  width: 32px;
+  height: 32px;
+}
+
+/* Texto + barra */
+.icon-item .item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.icon-item span {
+  font-size: 0.95em;
+  color: #0b2239;
+}
+
+/* ================= METER ================= */
+
+meter {
+  width: 100%;
+  height: 12px;
+  border-radius: 6px;
+}
+
+meter::-webkit-meter-bar {
+  background: #e0e0e0;
+  border-radius: 6px;
+}
+
+meter::-webkit-meter-optimum-value {
+  background: linear-gradient(90deg, #19c37d, #1fa2ff);
+  border-radius: 6px;
+}
+
+meter::-moz-meter-bar {
+  background: linear-gradient(90deg, #19c37d, #1fa2ff);
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+  background: linear-gradient(90deg, #30d5c8, #5ef0df);
+  border-radius: 12px;
+  color: #243b55;
+  text-align: center;
+  padding: 12px;
+  margin-top: 20px;
+}
+
+footer a {
+  color: #ffe96a;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* Tablet */
+@media (min-width: 576px) {
+  main {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+
+  #formacion {
+    width: 35%;
+  }
+
+  #tecnologias {
+    width: 60%;
+  }
+}
+
+/* Desktop */
+@media (min-width: 992px) {
+  main {
+    max-width: 1200px;
+  }
+
+  #formacion {
+    width: 30%;
+  }
+
+  #tecnologias {
+    width: 65%;
+  }
+}
